@@ -5,4 +5,6 @@ The class requires Ruby 2.3.x however for my Jekyll blog it requires `ruby 2.6.3
 
 So for our classwork I installed `Ruby 2.3.7` by doing `rbenv install 2.3.7 `
 
-Now when I need to use 2.3.7 I will set it as global ruby to use by using `rbenv global 2.3.7` after that I can reset by using `rbenv global --unset` when using jekyll.
+Now when I need to use 2.3.7 I will set it as global ruby to use by using `rbenv global 2.3.7` after that I can reset by using `rbenv global 2.6.3` when using jekyll.
+
+- `rbenv versions` to see all the installed ruby
